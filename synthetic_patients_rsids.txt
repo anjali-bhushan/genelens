@@ -1,0 +1,13 @@
+# GeneLens synthetic test patients (paste one block at a time into the app)
+# GL-P001  sickle cell disease + CYP2C19*2 carrier
+rs334, rs4244285, rs1801133
+# GL-P002  BRCA1 carrier + chemotherapy toxicity risk
+rs80357906, rs3918290, rs1142345
+# GL-P003  familial defective ApoB + statin/warfarin sensitivity
+rs5742904, rs4149056, rs1799853, rs9923231
+# GL-P004  cystic fibrosis + CYP2C19 poor metaboliser + protective PCSK9
+rs113993960, rs4244285, rs11591147
+# GL-P005  tooth agenesis (WNT10A) + TP53 + CYP2C19*17 + CYP2C9*3
+rs121908120, rs28934578, rs12248560, rs1057910
+# GL-P006  control
+rs1801133
